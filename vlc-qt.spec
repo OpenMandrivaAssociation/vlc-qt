@@ -15,10 +15,10 @@
 Summary:	A simple library to connect Qt application with libvlc
 Name:		vlc-qt
 Version:	1.1.1
-Release:	1
+Release:	2
 License:	GPLv3+
 Group:		System/Libraries
-Url:		https://projects.tano.si/library
+Url:		https://vlc-qt.tano.si/
 Source:		https://github.com/vlc-qt/vlc-qt/archive/%{name}-%{version}.tar.gz
 #Patch0:		vlc-qt-0.8.1-linkage.patch
 # Also build pkgconfig files for QML and widgets libraries
